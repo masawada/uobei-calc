@@ -11,7 +11,7 @@
   "type": "module",
   "private": true,
   "dependencies": {
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "overrides": {
     "rollup": "4.67.5",
